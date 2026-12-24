@@ -1,0 +1,233 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3kd0gwfm-w7nu.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+13:"ViewportBoundary"
+14:I[97367,["$2"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$2"],"$15"]
+17:"$Sreact.suspense"
+18:I[27201,["$2"],"IconMark"]
+:HL["/world/site.css?v=1bf606d684","style"]
+6:X
+6:C
+7:X
+9:T4db,:root{--valley:url(/world/img/valley.webp);--road:url(/world/img/road.webp);--mist:url(/world/img/mist.webp);--hands:url(/world/img/hands.webp);--cherry:url(/world/img/cherry.webp);--society:url(/world/img/society.webp);--roast:url(/world/img/roast.webp);--cup:url(/world/img/cup.webp);--hill:url(/world/img/hill.webp);--group:url(/world/img/group.webp);--g-path:url(/world/img/g-path.webp);--s-flower:url(/world/img/s-flower.webp);--s-green:url(/world/img/s-green.webp);--s-turn:url(/world/img/s-turn.webp);--s-ripe:url(/world/img/s-ripe.webp);--palm:url(/world/img/palm.webp);}@font-face{font-family:Montserrat;font-weight:300;font-display:swap;src:url(/world/fonts/Montserrat-Light.woff2) format('woff2')}@font-face{font-family:Montserrat;font-weight:400;font-display:swap;src:url(/world/fonts/Montserrat-Regular.woff2) format('woff2')}@font-face{font-family:Montserrat;font-weight:500;font-display:swap;src:url(/world/fonts/Montserrat-Medium.woff2) format('woff2')}@font-face{font-family:Plex;font-weight:300;font-display:swap;src:url(/world/fonts/ibm-plex-mono-latin-300-normal.woff2) format('woff2')}@font-face{font-family:Plex;font-weight:400;font-display:swap;src:url(/world/fonts/ibm-plex-mono-latin-400-normal.woff2) format('woff2')}10:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L11","p":"$@12","v":null,"s":"$7"}}]]
+d:[["children",{"s":"our-origins","h":96,"d":{"r":"$Le","p":"$@f","v":"$6","s":"$7"},"c":"$Q10"}]]
+8:[["children",{"s":"(world)","h":112,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/_next/static/chunks/1du1vlday2jx8.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"$9"}}],["$","link",null,{"rel":"stylesheet","href":"/world/site.css?v=1bf606d684"}]]}],["$","body",null,{"suppressHydrationWarning":true,"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://thepearlcoffees.com/#org\",\"name\":\"The Pearl Coffees\",\"legalName\":\"Agroverse UG (haftungsbeschränkt)\",\"url\":\"https://thepearlcoffees.com/\",\"logo\":\"https://thepearlcoffees.com/icon.png\",\"email\":\"founder@thepearlcoffees.com\",\"sameAs\":[\"https://www.instagram.com/thepearlcoffees/\",\"https://www.linkedin.com/company/agroverse-innovations/\"],\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Ewaldstraße 90C\",\"postalCode\":\"12524\",\"addressLocality\":\"Berlin\",\"addressCountry\":\"DE\"}},{\"@type\":\"WebSite\",\"@id\":\"https://thepearlcoffees.com/#site\",\"url\":\"https://thepearlcoffees.com/\",\"name\":\"The Pearl Coffees\",\"publisher\":{\"@id\":\"https://thepearlcoffees.com/#org\"}}]}"}}],"$La","$Lb"]}]]}]]}],"p":"$@c","v":null,"s":"$7"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#2C1A0E"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Our Origins — The Pearl Coffees"}],["$","meta","1",{"name":"description","content":"Araku Valley, India: 57 tribal farmers in six mandals, harvest from November to March, roasted in Araku and sent to Berlin. Coorg, Wayanad and Nilgiri are resting."}],["$","link","2",{"rel":"canonical","href":"https://thepearlcoffees.com/our-origins/"}],["$","meta","3",{"property":"og:title","content":"Our Origins — The Pearl Coffees"}],["$","meta","4",{"property":"og:description","content":"Araku Valley, India: 57 tribal farmers in six mandals, harvest from November to March, roasted in Araku and sent to Berlin. Coorg, Wayanad and Nilgiri are resting."}],["$","meta","5",{"property":"og:url","content":"https://thepearlcoffees.com/our-origins/"}],["$","meta","6",{"property":"og:site_name","content":"The Pearl Coffees"}],["$","meta","7",{"property":"og:locale","content":"en"}],["$","meta","8",{"property":"og:image","content":"https://thepearlcoffees.com/og/home.jpg"}],["$","meta","9",{"property":"og:image:width","content":"1200"}],["$","meta","10",{"property":"og:image:height","content":"630"}],["$","meta","11",{"property":"og:image:alt","content":"Araku Valley, India, seen through the trees"}],["$","meta","12",{"property":"og:type","content":"website"}],["$","meta","13",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","14",{"name":"twitter:title","content":"Our Origins — The Pearl Coffees"}],["$","meta","15",{"name":"twitter:description","content":"Araku Valley, India: 57 tribal farmers in six mandals, harvest from November to March, roasted in Araku and sent to Berlin. Coorg, Wayanad and Nilgiri are resting."}],["$","meta","16",{"name":"twitter:image","content":"https://thepearlcoffees.com/og/home.jpg"}],["$","meta","17",{"name":"twitter:image:alt","content":"Araku Valley, India, seen through the trees"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/icon.png?icon.2eah-d015vb8b.png","sizes":"256x256","type":"image/png"}],["$","$L18","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$7"}},"u":"$@1a","b":"CWdm92BRX8Wv9W7mvqR8a"}
+1b:"/_next/static/chunks/1du1vlday2jx8.js"
+1c:I[44525,["$1b"],"default"]
+a:["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:style","children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:1:props:style","children":404}],["$","div",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:style","children":["$","h2",null,{"style":"$0:t:t:d:r:props:children:1:props:notFound:0:1:props:children:props:children:2:props:children:props:style","children":"This page could not be found."}]}]]}]}]],[]]}]
+b:["$","$L1c",null,{}]
+e:["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}]
+1d:T526c,<canvas id="gl" aria-hidden="true"></canvas>
+<canvas id="shade" aria-hidden="true"></canvas>
+<canvas id="air" aria-hidden="true"></canvas>
+<canvas id="leaf" aria-hidden="true"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="probe" aria-hidden="true"><b></b></div>
+<div id="ret" aria-hidden="true"><svg viewBox="-60 -60 120 120"><circle class="p" r="22"/><circle r="22"/><path d="M-52 0H-30M30 0H52M0-52V-30M0 30V52"/><circle class="d" r="3.4"/></svg><p><b>Araku Valley</b>18.33° N, 82.88° E<br>Andhra Pradesh, India</p></div>
+<div id="hud"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><p class="ix" aria-hidden="true"></p>
+  <div class="alt" aria-hidden="true"><span>View alt.</span><b class="av"></b><div class="rul"></div></div>
+  <div class="ch" role="group" aria-label="Chapters"></div>
+  <a class="pc" href="/our-pearls/"><canvas width="78" height="124" aria-hidden="true"></canvas><span><em>Araku Pearl</em><b>Forest Whisper</b><em class="v">View the coffee</em></span></a>
+  <p class="clock2" aria-hidden="true"></p></div>
+<div id="fly" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header id="bar">
+  <a class="logo" href="/" aria-label="The Pearl Coffees, home"><img class="d" src="/world/img/wm.webp" alt="" width="420" height="99"><img class="l" src="/world/img/wordmark-white-c.webp" alt="" width="420" height="99"></a>
+  <nav id="nav" aria-label="Main">
+    <ul></ul>
+    <svg id="ridge" aria-hidden="true"><path class="r0"/><path class="ra"/><path class="r1"/></svg>
+    <i id="roll" aria-hidden="true"></i>
+    <p id="hint" aria-hidden="true"></p>
+  </nav>
+  <button class="cta small" data-order><i></i><span>Order</span></button>
+  <button id="mbtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M7 24C11 24 12 15 17 15S23 23 27 21 31 17 33 17"/><circle cx="17" cy="11.5" r="3.4"/></svg></button>
+</header>
+
+<div id="menu" hidden>
+  <ul></ul>
+  <div class="mfoot"><button class="cta" data-order><i></i><span>Order Forest Whisper</span></button><p class="clock"></p></div>
+</div>
+
+<main id="main" tabindex="-1">
+
+<!-- HOME -->
+<template><article class="page" id="p-home" data-page="home" hidden>
+  <section class="scene hero" data-s="hero">
+    <div class="txt">
+      <p class="k">Single-origin, India</p>
+      <h1><span>One valley.</span> <span>57 farmers.</span> <span>One pearl.</span></h1>
+      <p class="lead">Single-origin specialty coffee from Araku Valley.</p>
+      <div class="acts"><button class="cta" data-order><i></i><span>Order Forest Whisper</span></button><a class="ln" href="/our-origins/">See where it grows</a></div>
+    </div>
+    <p class="sd" aria-hidden="true">Scroll to descend<i></i></p>
+  </section>
+  <section class="scene dive" data-s="dive" aria-hidden="true"></section>
+  <section class="scene tall" data-s="hills"><div class="txt pin">
+    <h2>Into the Eastern Ghats</h2>
+    <p>Forest Whisper grows at 1,150 m, in hills that rise to about 1,500 m. The line on the land marks that height.</p>
+    <p class="tip fine">Move over the land to read its height.</p>
+  </div></section>
+  <section class="scene taller" data-s="leaf"><div class="txt pin">
+    <h2>Every vein ends at a farmer</h2>
+    <p>Each vein stands for one of our 57 farmers.</p>
+  </div></section>
+  <section class="scene tall" data-s="farm"><div class="txt pin">
+    <h2>57 tribal farmers, six mandals</h2>
+    <p>Direct partnership, under a signed MOU.</p>
+    <p class="fine">Every dot is a farmer. Positions are approximate.</p>
+    <a class="ln" href="/our-origins/">Meet the farmers</a>
+  </div></section>
+  <section class="scene solid meet" data-s="calm">
+    <figure class="m1"><img loading="lazy" src="/world/img/forest.webp" alt="The founder shows a handful of ripe coffee cherries to three farmers between coffee plants" width="1117" height="1400"><figcaption>The founder with three of our farmers. Araku Valley, December 2024.</figcaption></figure>
+    <div class="tx"><p class="k">The people</p>
+    <h2>We meet where the coffee grows.</h2><p class="lead">The founder is a farmer's son from Andhra Pradesh, and keeps going back to Araku.</p><a class="ln" href="/journal/why-agroverse/" data-story="0">Read how it began</a>
+      <figure class="m2"><img loading="lazy" src="/world/img/pick.webp" alt="The founder and a farmer checking cherries on the branch" width="750" height="900"><figcaption>Checking the cherries on the branch. Araku Valley.</figcaption></figure></div>
+  </section>
+  <section class="scene forms" data-s="forms"><div class="stick">
+    <div class="txt"><p class="k" id="fk">From the cherry to the roasted bean</p><h2 id="fh"></h2></div>
+    <div class="steps" role="group" aria-label="From cherry to roasted bean"></div>
+  </div></section>
+  <section class="scene tland" data-s="tland" id="taste">
+    <div class="tl1"><h2>How does <span class="nb">Forest Whisper</span> taste?</h2><p class="lead">Single-origin specialty coffee from Araku Valley.</p></div>
+    <div class="bagbox" id="bag1"></div>
+    <div class="tl2"><button class="cta wide" data-order><i></i><span>Order</span><em data-price></em></button>
+      <p class="fine"><span data-size></span>, incl. VAT, <span data-base></span>. Shipping in Germany 2,99&nbsp;€.</p>
+      <a class="ln" href="/contact/" data-mode="wholesale">Café or hotel? Request a sample</a></div>
+    <ul class="tw" aria-label="It tastes of"><li><span>Honey</span></li><li><span>Sugarcane</span></li><li><span>Chocolate</span></li><li><span>Caramel</span></li></ul>
+  </section>
+</article></template>
+
+<!-- OUR PEARLS -->
+<template><article class="page" id="p-our-pearls" data-page="our-pearls" hidden>
+  <section class="scene shop" data-s="shop">
+    <div class="who"><p class="k">Araku Pearl, the first one</p><h1><img class="sig" src="/world/img/fw-signature-c.webp" alt="Forest Whisper" width="620" height="230"></h1>
+      <p>Single-origin specialty coffee from Araku Valley.</p>
+      <ul class="sp2"><li>Grown at 1,150 m</li><li>Medium dark roast</li><li>Roasted in Araku</li></ul></div>
+    <div class="bw"><div class="bagbox" id="bag2"></div></div>
+    <div class="buy">
+      <div class="chs"><div><p>Size</p><span data-ch="size"></span></div><div><p>Grind</p><span data-ch="grind"></span></div></div>
+      <button class="cta wide" data-checkout><i></i><span>Order</span><em data-price></em></button>
+      <p class="fine"><span data-price></span> incl. VAT, <span data-base></span>. Shipping in Germany 2,99&nbsp;€. <span data-del>Usually 2 to 4 working days, with DHL tracking.</span></p>
+      <a class="ln" href="#wholesale" data-jump="wholesale">Café or hotel? See wholesale</a>
+    </div>
+    <div class="tb"><p>It tastes of</p><ul class="taste"></ul></div>
+  </section>
+  <section class="scene solid grew" data-s="calm">
+    <figure><img loading="lazy" src="/world/img/ramanna.webp" alt="Savaravelli Ramanna in his coffee forest, Ananthagiri" width="560" height="700"><figcaption>Savaravelli Ramanna, Ananthagiri<br><span class="m">AGV-ANT-COF-0008</span></figcaption></figure>
+    <div class="tx"><p class="k">The people</p><h2>Meet Savaravelli Ramanna</h2>
+      <p class="lead">He farms in Ananthagiri. He is one of 57 tribal farmers in six mandals onboarded with us, under a signed MOU with the Araku Tribal Development and Sustainable Agriculture Society.</p>
+      <p class="lead">Farmers are paid within seven working days.</p>
+      <a class="ln" href="/our-origins/">Meet the farmers</a>
+      <details class="fold"><summary>Produktinformation <span lang="en">(product information)</span></summary>
+        <dl lang="de"><dt>Produkt<small lang="en">Product</small></dt><dd>Forest Whisper, gerösteter Kaffee, ganze Bohne oder gemahlen für Espresso<small lang="en">Forest Whisper, roasted coffee, whole bean or espresso grind</small></dd><dt>Zutaten<small lang="en">Ingredients</small></dt><dd>100 % Röstkaffee<small lang="en">100% roasted coffee</small></dd><dt>Nettofüllmenge<small lang="en">Net weight</small></dt><dd data-size></dd><dt>Ursprungsland<small lang="en">Origin</small></dt><dd>Indien (Araku Valley, Andhra Pradesh)<small lang="en">India (Araku Valley, Andhra Pradesh)</small></dd><dt>Lagerung<small lang="en">Storage</small></dt><dd>Kühl und trocken lagern. Nach dem Öffnen in einem luftdichten Behälter aufbewahren.<small lang="en">Keep cool and dry. Once opened, keep in an airtight container.</small></dd><dt>MHD und Charge<small lang="en">Best before and lot</small></dt><dd>Siehe Verpackung<small lang="en">See the bag</small></dd><dt>Importeur<small lang="en">Importer</small></dt><dd>Agroverse UG (haftungsbeschränkt), Ewaldstraße 90C, 12524 Berlin, Deutschland</dd></dl></details>
+    </div>
+  </section>
+  <section class="scene solid rest" data-s="calm"><div class="stick">
+    <div class="tx"><h2>Four pearls. One is lit.</h2><p class="lead">Araku is here now. Coorg, Wayanad and Nilgiri are resting, with no date yet.</p>
+      <a class="ln" href="#news" data-jump="news">Tell me when one is ready</a></div>
+    <div class="cst" role="group" aria-label="Four coffee regions in India"><a href="/our-origins/"><em><b>Araku</b>Live now</em></a><a href="#news" data-jump="news"><em><b>Coorg</b>Resting</em></a><a href="#news" data-jump="news"><em><b>Wayanad</b>Resting</em></a><a href="#news" data-jump="news"><em><b>Nilgiri</b>Resting</em></a></div>
+  </div></section>
+  <section class="scene solid whole" id="wholesale" data-s="calm">
+    <div class="whead"><div><p class="k">For cafés, hotels and shops</p><h2>Serving Forest Whisper to your guests?</h2><p class="kn"><b aria-hidden="true">3 kg</b><span><span class="vh">3 kg </span>Minimum order. The same as twelve 250&nbsp;g bags.</span></p></div><div class="kg" aria-hidden="true"></div></div>
+    <div class="climb">
+      <ol><li><i></i><h3>Tell us</h3><p>About your café, hotel or shop.</p></li><li><i></i><h3>Taste first</h3><p>Qualified businesses receive a sample.</p></li><li><i></i><h3>First order</h3><p>Starts at 3 kg. Prices on request.</p></li><li class="go"><i></i><a class="cta" href="/contact/" data-mode="wholesale"><i></i><span>Ask about wholesale</span></a></li></ol></div>
+  </section>
+</article></template>
+
+<!-- OUR ORIGINS -->
+<article class="page" id="p-our-origins" data-page="our-origins">
+  <section class="scene split" data-s="split"><div class="stick">
+    <div class="photo" style="background-image:var(--valley)"></div>
+    <h1 aria-label="Araku"><span class="on" aria-hidden="true">Araku</span><span class="off" aria-hidden="true">Araku</span></h1>
+    <p class="sub on">Four origins. One is live.</p><p class="sub off" aria-hidden="true">Four origins. One is live.</p>
+    <div class="edge" aria-hidden="true"><i></i></div>
+    <input id="wipe" type="range" min="0" max="100" value="60" aria-label="Slide between the photo and the land">
+    <p class="fine sl">Drag the pearl: photo on one side, real heights on the other.</p>
+  </div></section>
+  <section class="scene shade" data-s="calm"><div class="pic" style="background-image:var(--mist)"></div><div class="txt"><p class="k">1, under the canopy</p><h2>Coffee grows in the shade.</h2><p>Forest trees above, coffee plants below.</p></div></section>
+  <section class="scene people" data-s="people"><div class="txt pin">
+    <p class="k">2, the people</p><h2>Fifty-seven farmers.</h2><p>Six mandals. 35 in Araku Valley, 22 across five more.</p>
+    <ul class="mand"></ul>
+    <p class="fine">Every dot is a farmer on the Pearl register. Positions are approximate.</p>
+    <a class="ln" href="/our-pearls/">See Forest Whisper</a>
+  </div></section>
+  <section class="scene solid kit" data-s="calm"><div class="tx"><p class="k">3, looked after</p><h2>A safety kit and a tool kit for every farmer.</h2><p class="lead">Forest work means cold, insects and snakes.</p><a class="ln" href="/journal/the-mou/" data-story="1">What we pay and provide</a></div><figure><img loading="lazy" src="/world/img/kit.webp" alt="A farmer in a yellow safety suit and orange gloves, checking a coffee plant" width="900" height="638"><figcaption>Safety kit in use, Araku Valley, April 2026</figcaption></figure></section>
+  <section class="scene season" data-s="season"><div class="stick">
+    <div class="sh"><p class="k">4, the season</p><h2>One year on the branch.</h2><ol class="mo"></ol><p class="fine">Our own photographs. The last three: December 2024.</p></div>
+    <div class="ys"></div>
+  </div></section>
+  <section class="scene journey" data-s="walk"><div class="stick">
+    <ol class="world"></ol><p class="jl" aria-hidden="true">Araku</p><p class="jl" aria-hidden="true">Berlin</p>
+    <div class="jh"><div><p class="k">5, the journey</p><h2>From the farm to your cup.</h2></div><div class="pn"><button data-step="-1" aria-label="Previous step"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button data-step="1" aria-label="Next step"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+    <div class="jnav" role="group" aria-label="Five steps from farm to cup"></div>
+  </div></section>
+  <section class="scene solid end" data-s="calm"><figure><img loading="lazy" src="/world/img/smile.webp" alt="The founder takes a smiling selfie with three farmers in the coffee forest" width="1500" height="1125"><figcaption>The founder with three of our farmers. Araku Valley, December 2024.</figcaption></figure><div class="tx"><p class="k">Forest Whisper</p><h2>Taste where it grows.</h2><p class="lead">Single-origin, tribal grown, roasted in Araku.</p><div class="acts"><button class="cta" data-order><i></i><span>Order</span><em data-price></em></button><a class="ln" href="/our-pearls/">Meet Forest Whisper</a></div></div></section>
+</article>
+
+<!-- JOURNAL -->
+<template><article class="page" id="p-journal" data-page="journal" hidden>
+  <section class="scene jmap" data-s="map"><div class="txt"><p class="k">Journal, 5 entries</p><h1>Stories from Araku Valley.</h1><p class="lead">The founder, the farmers, the cup. Plans are marked as plans.</p></div><div id="jdots"></div></section>
+  <section class="scene solid jlist" data-s="trace"><svg id="trail" hidden aria-hidden="true"><path class="r0"/><path class="r1"/></svg><i id="tp" hidden aria-hidden="true"></i><ul></ul></section>
+  <section class="scene solid photos" data-s="calm"><div class="jh"><div><p class="k">Araku Valley</p><h2>See the place in photographs.</h2></div><div class="pn"><button data-step="-1" aria-label="Previous photo"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><button data-step="1" aria-label="Next photo"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div></div><ol class="rail" tabindex="0" aria-label="Photographs from Araku Valley"></ol><div class="acts"><a class="ln" href="/our-origins/">Walk through Our Origins</a></div></section>
+</article></template>
+
+<!-- CONTACT -->
+<template><article class="page" id="p-contact" data-page="contact" hidden>
+  <section class="scene write" data-s="write">
+    <div class="fcol"><p class="k">Contact</p><h1>Write to us.</h1><p class="lead">Every message goes straight to the founder in Berlin.</p>
+      <form id="form" novalidate>
+        <div class="tabs" role="group" aria-label="What brings you here"><button type="button" data-m="hello" aria-pressed="true"><b>Say hello</b><span>Questions, press, anything</span></button><button type="button" data-m="wholesale" aria-pressed="false"><b>Wholesale</b><span>Café, hotel or shop, from 3 kg</span></button><i aria-hidden="true"></i></div>
+        <div id="fields"></div>
+        <div class="send"><button class="cta" type="submit"><i></i><span id="sendt">Send message</span></button><p class="fine" id="count">0 of 900 characters</p></div>
+      </form>
+      <div id="done" hidden tabindex="-1"><h2>Thank you.</h2><p class="lead" role="status"></p><button class="ln" type="button" id="again">Write another</button></div>
+    </div>
+    <div class="orbcol" aria-hidden="true"><svg id="words" viewBox="-250 -250 500 500"><defs><path id="wp" d="M0-228A228 228 0 1 1-.01-228"/></defs><text><textPath href="#wp" textLength="1425">Write to us. Every message goes straight to the founder. Berlin. Araku Valley.  </textPath></text></svg><svg id="rings" viewBox="-250 -250 500 500"></svg><div class="orb"><img loading="lazy" src="/world/img/signet-maroon-tight.webp" alt=""></div><p class="k" id="lay">Every word adds a ring</p></div>
+    <svg id="thread" aria-hidden="true"><path/><circle r="6"/></svg>
+  </section>
+  <section class="scene solid direct" data-s="calm"><p class="k">Direct lines</p><h2>Or skip the form</h2><p class="two" aria-hidden="true"><span><em><b>Araku Valley</b><u></u></em></span><span><em><b>Berlin</b><u></u></em></span></p><ul></ul></section>
+</article></template>
+
+<footer id="foot">
+  <a id="next" class="nextp" href="/our-pearls/"><b></b><em></em></a>
+  <div class="night">
+    <div class="ntop">
+      <form id="news" novalidate><h2>New pearls, first.</h2><p>One email when a new origin or lot arrives. No more than that.</p>
+        <div class="em"><label for="nmail" class="vh">Your email</label><input id="nco" name="company" class="vh" tabindex="-1" autocomplete="off" aria-hidden="true"><input id="nmail" type="email" autocomplete="email" placeholder="Your email"><button class="cta gold" type="submit"><i></i><span>Subscribe</span></button></div>
+        <label class="chk" lang="de"><input type="checkbox" id="nok"><i aria-hidden="true"></i><span>Ich möchte den Newsletter der Agroverse UG (The Pearl Coffees) erhalten und willige in die Verarbeitung meiner E-Mail-Adresse über Klaviyo ein. Abmeldung jederzeit über den Link in jeder E-Mail. Details in der <a href="/datenschutz/#newsletter" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>.<span class="en" lang="en">I would like to receive the newsletter and agree that my email address is processed through Klaviyo. I can unsubscribe at any time with the link in every email.</span></span></label>
+        <p id="nmsg" role="status"></p></form>
+      <div class="cols"><div><h3>The coffee</h3><a href="/our-pearls/">Our Pearls</a><a href="/our-origins/">Our Origins</a><a href="/journal/">Journal</a></div><div><h3>For businesses</h3><a href="/contact/" data-mode="wholesale">Wholesale, from 3&nbsp;kg</a><a href="/contact/">Contact</a></div><div><h3>Stay close</h3><a href="https://www.instagram.com/thepearlcoffees/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.linkedin.com/company/agroverse-innovations/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://wa.me/491634765874" target="_blank" rel="noopener noreferrer">WhatsApp</a></div></div>
+    </div>
+    <div class="nbot"><p class="clock"></p><p class="legal"><a href="/impressum/">Impressum</a><a href="/datenschutz/">Datenschutz</a><a href="/widerruf/">Widerruf/AGB</a><a href="/widerruf/#vertrag-widerrufen">Vertrag widerrufen</a><button type="button" id="ck">Cookie-Einstellungen</button></p><p class="fine">Agroverse UG (haftungsbeschränkt), Ewaldstraße 90C, 12524 Berlin</p></div>
+  </div>
+</footer>
+</main>
+
+<div id="dock"><canvas width="78" height="124" aria-hidden="true"></canvas><p><b>Forest Whisper</b><span data-size></span>, from Araku Valley</p><button class="cta small" data-order><i></i><span>Order</span></button></div>
+
+<dialog id="order" aria-labelledby="ot"><button class="x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="obag"><canvas width="389" height="620" aria-hidden="true"></canvas><p id="obn" hidden>The picture shows the 250 g bag.</p></div>
+  <div class="oin"><h2 id="ot">Your coffee</h2><div data-say></div>
+    <dl class="sum"><dt><span data-size></span> (<span data-base></span>)</dt><dd data-price></dd><dt>Shipping in Germany</dt><dd>2,99&nbsp;€</dd><dt class="t">Total, incl. VAT</dt><dd class="t" id="total"></dd></dl>
+    <button class="cta wide" data-checkout><i></i><span>Go to checkout</span></button><p class="fine" id="omsg">Secure payment with Stripe. There you confirm the grind and add your address.<br><a href="/widerruf/" target="_blank">Widerruf und AGB</a>, <a href="/datenschutz/" target="_blank">Datenschutz</a></p></div>
+</dialog>
+
+<dialog id="read" aria-labelledby="rt"><div class="rs"><button class="x" data-close aria-label="Close story"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button><div class="rpic"></div><div class="rbody"><svg id="climb" aria-hidden="true" preserveAspectRatio="none"><path class="r0"/><path class="r1"/></svg><i id="cp" aria-hidden="true"></i><div class="rtext"></div></div></div></dialog>
+
+<script type="application/json" id="cfg">{"base":"","title":"The Pearl Coffees — Single-origin coffee from India","open":true,"tracking":true,"pay":{"250":"https://buy.stripe.com/5kQfZif650vh9zyeY39fW02","1000":"https://buy.stripe.com/28E6oI1ff6TF8vu7vB9fW03"}}</script><script defer src="/world/app.js?v=1bf606d684"></script>11:["$","$1","c",{"children":[["$","div",null,{"id":"world","suppressHydrationWarning":true,"dangerouslySetInnerHTML":{"__html":"$1d"}}],null,"$L1e"]}]
+1f:I[97367,["$2"],"OutletBoundary"]
+7:300
+1e:["$","$L1f",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@20"}]}]
+1a:true
+7:C
+20:null
+f:"$undefined"
+c:"$undefined"
+5:"$undefined"
+19:"$undefined"
+12:"$undefined"
