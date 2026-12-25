@@ -1,6 +1,6 @@
-:HL["/world/site.css?v=1bf606d684","style"]
+:HL["/world/site.css?v=3f80997346","style"]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"route-of-one-bag","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"journal","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(world)","h":262256,"c":"$Q2"}]]
-0:{"b":"CWdm92BRX8Wv9W7mvqR8a","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"0pKj0cCTq6FcTfto599ni","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
